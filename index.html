@@ -57,4 +57,30 @@ button:disabled{opacity:.4;cursor:not-allowed}
 .tree-transfer-label{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:600}
 .tree-preview{max-height:220px;overflow:auto;background:#f6f0e7;border-radius:8px;margin:8px 0;padding:8px;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
 @media(max-width:380px){main{padding:12px}.tree-body{padding-left:5px;padding-right:5px}.tree-node>summary{gap:5px;padding:10px 6px}.tree-actions button,.tree-order button{padding:7px 6px}}
-</style><header><small>MY JAPAN LIFE · V1.5</small><h1>🧸 我的日本生活小宇宙</h1><div>雅璇的 Working Holiday Diary</div></header><nav id="nav"></nav><main id="main"></main><footer>資料儲存在此瀏覽器｜請定期備份</footer><div id="bottom"></div><dialog id="taskDialog" aria-label="任務編輯視窗"></dialog><script src="app.js?v=1.5"></script></html>
+
+/* V1.6 health: compact, responsive records in the original cream palette. */
+.health-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}
+.health-tabs button{font-size:14px;min-height:44px;padding:8px 5px}
+.health-intro p{line-height:1.6;margin:8px 0}
+.health-section{padding:12px}
+.health-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+.health-section-head h3{font-size:16px;margin:0}
+.health-section-head button{font-size:13px;padding:7px 10px;flex-shrink:0}
+.health-record{border:1px solid #e3d6c7;border-radius:11px;margin:8px 0;background:#fffdf9}
+.health-record>summary{display:flex;align-items:flex-start;gap:9px;padding:11px 9px;list-style:none;margin:0!important}
+.health-record>summary::-webkit-details-marker{display:none}
+.health-record[open]>summary>.tree-chevron{transform:rotate(45deg);margin-top:5px}
+.health-title{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
+.health-title strong{font-size:15px}
+.health-title small{font-size:12px;color:#806e60;font-weight:400}
+.health-expiry{color:#a13e37;background:#f4ded8;padding:4px 6px;border-radius:7px;font-size:11px;flex-shrink:0}
+.health-record-body{padding:0 12px 10px}
+.health-data{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:10px;padding:9px 0;border-bottom:1px solid #eee3d6;font-size:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+.health-data span:first-child{color:#806e60}
+.health-emergency{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.health-emergency>div{border:1px solid #e3d6c7;border-radius:12px;padding:12px;text-align:center}
+.health-emergency b{display:block;color:#a13e37;font-size:26px}
+.health-emergency small{display:block;font-size:13px}
+.homegrid14 .homecard14:last-child:nth-child(odd){grid-column:1/-1;min-height:88px;flex-direction:row}
+@media(min-width:580px){.health-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style><header><small>MY JAPAN LIFE · V1.6</small><h1>🧸 我的日本生活小宇宙</h1><div>雅璇的 Working Holiday Diary</div></header><nav id="nav"></nav><main id="main"></main><footer>資料儲存在此瀏覽器｜請定期備份</footer><div id="bottom"></div><dialog id="taskDialog" aria-label="任務編輯視窗"></dialog><script src="app.js?v=1.6"></script></html>
