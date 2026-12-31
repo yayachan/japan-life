@@ -83,4 +83,42 @@ button:disabled{opacity:.4;cursor:not-allowed}
 .health-emergency small{display:block;font-size:13px}
 .homegrid14 .homecard14:last-child:nth-child(odd){grid-column:1/-1;min-height:88px;flex-direction:row}
 @media(min-width:580px){.health-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
-</style><header><small>MY JAPAN LIFE · V1.6</small><h1>🧸 我的日本生活小宇宙</h1><div>雅璇的 Working Holiday Diary</div></header><nav id="nav"></nav><main id="main"></main><footer>資料儲存在此瀏覽器｜請定期備份</footer><div id="bottom"></div><dialog id="taskDialog" aria-label="任務編輯視窗"></dialog><script src="app.js?v=1.6"></script></html>
+
+/* V1.7: compact two-currency allocation overview and nested money categories. */
+.allocation-explain{line-height:1.65;margin:8px 0 12px}
+.allocation-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.allocation-balance{background:#fffdf9;border:1px solid #e2cfb8;border-radius:15px;padding:13px;min-width:0}
+.allocation-yen{background:#f4f6ef;border-color:#d8dfcf}
+.allocation-balance-head,.allocation-section-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.allocation-balance-head h3,.allocation-section-head h3{margin:0;font-size:15px;font-weight:700}
+.allocation-balance-head button,.allocation-section-head button{font-size:13px;padding:7px 9px;min-height:36px}
+.allocation-total{font-size:clamp(19px,4.2vw,25px);font-weight:750;display:block;margin:3px 0 12px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.allocation-balance-row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 8px;font-size:12px;margin:6px 0}
+.allocation-balance-row b{font-size:14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.allocation-remaining{color:#577052}
+.allocation-balance progress{height:6px;display:block;margin-top:10px}
+.allocation-section{padding:13px}
+.allocation-section-head{margin-bottom:9px}
+.allocation-section-head h3{font-size:17px}
+.allocation-group{background:#fffdf9;border:1px solid #dfd0be;border-radius:12px;margin:8px 0}
+.allocation-group>summary{display:flex;align-items:flex-start;gap:8px;list-style:none;margin:0!important;padding:12px 10px;background:#f3eade;border-radius:11px}
+.allocation-group[open]>summary{border-radius:11px 11px 0 0;border-bottom:1px solid #e7d8c7}
+.allocation-group>summary::-webkit-details-marker{display:none}
+.allocation-group[open]>summary>.tree-chevron{transform:rotate(45deg);margin-top:5px}
+.allocation-group-name{flex:1;min-width:0;font-size:16px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.allocation-group-name small,.allocation-item-name small{display:block;font-size:12px;color:#806e60;font-weight:400;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:3px}
+.allocation-group-sum{font-size:16px;font-variant-numeric:tabular-nums;text-align:right;max-width:55%;overflow-wrap:anywhere;line-height:1.5}
+.allocation-group-body{padding:4px 9px 10px}
+.allocation-item{border-bottom:1px solid #eee4d8;padding-left:11px;position:relative}
+.allocation-item::before{content:'↳';position:absolute;left:1px;top:12px;color:#aa9074;font-size:13px}
+.allocation-item-edit{border:0;background:none!important;text-align:left;width:100%;padding:11px 2px 11px 9px;display:flex;align-items:baseline;gap:7px;min-height:44px}
+.allocation-item-name{flex:1;min-width:0;overflow-wrap:anywhere}
+.allocation-item-edit b{text-align:right;font-size:14px;max-width:52%;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.allocation-pencil{color:#a1876b;flex-shrink:0}
+.allocation-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.allocation-actions button{font-size:13px;padding:8px 10px;min-height:38px}
+.allocation-empty{margin:12px 0;line-height:1.65}
+@media(max-width:400px){.allocation-overview{gap:7px}.allocation-balance{padding:10px}.allocation-section{padding:10px}.allocation-item-name{font-size:14px}.allocation-group-sum{font-size:15px}}
+@media(max-width:340px){.allocation-overview{grid-template-columns:1fr}}
+
+</style><header><small>MY JAPAN LIFE · V1.7</small><h1>🧸 我的日本生活小宇宙</h1><div>雅璇的 Working Holiday Diary</div></header><nav id="nav"></nav><main id="main"></main><footer>資料儲存在此瀏覽器｜請定期備份</footer><div id="bottom"></div><dialog id="taskDialog" aria-label="任務編輯視窗"></dialog><script src="app.js?v=1.7"></script></html>
